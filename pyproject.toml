@@ -1,0 +1,14 @@
+[project]
+name = "launchd-mcp"
+version = "0.1.0"
+description = "MCP server for managing Darwin launchd services via launchctl"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+]
